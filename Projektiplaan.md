@@ -2,7 +2,7 @@
 ## Tehnoloogiad ja kodeerimiskeeled  
 Python, HTML, CSS, Javascript, SQL  
   
-## **Meeskonna ja rolli kirjeldus: **  
+## Meeskonna ja rolli kirjeldus:   
 
 Projektijuht on [?]() .
 Meie jaotus on üldiselt selline, et jagame iga etapi jaoks ülesanded laiali ning kõik aitavad kui kuskil tekib mingeid raskusi.
