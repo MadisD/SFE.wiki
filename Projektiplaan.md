@@ -1,22 +1,26 @@
-Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada
-## Tehnoloogiad ja kodeerimiskeeled
-Me kasutame oma projektis pythonit ja 
-Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? Kes on projekti juht? Või eksperimenteerite ilma juhita? Kuidas jaotate ülesandeid? Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
-Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
-Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti
+
+## Tehnoloogiad ja kodeerimiskeeled  
+Python, HTML, CSS, Javascript, SQL
+
+**Meeskonna ja rolli kirjeldus: **  
+
+Projektijuht on [?]() .
+Meie jaotus on üldiselt selline, et jagame iga etapi jaoks ülesanded laiali ning kõik aitavad kui kuskil tekib mingeid raskusi.
+Üldiselt tegeleb Oliver-Matis Lill serveripoolsete lahendustega ja Madis Dreifeld ning Art Reins tegelevad kujunduse ja Javascriptiga.
+Kokku saame vaid vajadusel. Üldiselt kasutame suhtluseks facebooki.
 
 
-**Tööülesannete jaotus**
+## **Tööülesannete jaotus**
 
-**1. etapp - 2p**
+### **1. etapp - 2p**
 
 5.4 Rakenduse koodirepositooriumi ülesseadmine (1p)
 5.5 Prototüüp (1p)  
   
-**2. etapp (08.03) - -1p**  
+### **2. etapp (08.03) - -1p**  
   Jäi esitamata   
   
-**3. etapp (22.03) - 6,6p**  
+### **3. etapp (22.03) - 6,6p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
@@ -25,7 +29,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 1.3 Agregeeritud andmete esitamine (1,2p)  
 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,2p)  
   
-**4. etapp (05.04) - 8p**  
+### **4. etapp (05.04) - 8p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
@@ -36,7 +40,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (1p)  
 2.4 Päringute arvu ja mahu piiramine (1p)  
   
-**5. etapp (26.04) - 5,4p**  
+### **5. etapp (26.04) - 5,4p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)   
@@ -45,7 +49,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 3.1 AJAX viited (0,8p)  
 3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna, st. millele viidati (0,8p)  
   
-**6. etapp (10.05) - 5p**  
+### **6. etapp (10.05) - 5p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)   
@@ -53,7 +57,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 5.1 Automaattestid (1p)  
 5.2 Jõudlustestid (1p)  
   
-**7. etapp (24.05) - 12p**  
+### **7. etapp (24.05) - 12p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
