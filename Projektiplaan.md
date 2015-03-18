@@ -1,20 +1,20 @@
 
 ## Tehnoloogiad ja kodeerimiskeeled  
-Python, HTML, CSS, Javascript, SQL
+Python, HTML, CSS, Javascript, SQL  
   
 ## **Meeskonna ja rolli kirjeldus: **  
 
 Projektijuht on [?]() .
 Meie jaotus on üldiselt selline, et jagame iga etapi jaoks ülesanded laiali ning kõik aitavad kui kuskil tekib mingeid raskusi.
 Üldiselt tegeleb Oliver-Matis Lill serveripoolsete lahendustega ja Madis Dreifeld ning Art Reins tegelevad kujunduse ja Javascriptiga.
-Kokku saame vaid vajadusel. Üldiselt kasutame suhtluseks facebooki.
+Kokku saame vaid vajadusel. Suhtluseks kasutame facebooki.
 
 
 ## **Tööülesannete jaotus**
 
 ### **1. etapp - 2p**
-
-5.4 Rakenduse koodirepositooriumi ülesseadmine (1p)
+  
+5.4 Rakenduse koodirepositooriumi ülesseadmine (1p)  
 5.5 Prototüüp (1p)  
   
 ### **2. etapp (08.03) - -1p**  
