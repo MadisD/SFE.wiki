@@ -14,18 +14,21 @@ Kokku saame vaid vajadusel. Suhtluseks kasutame facebooki.
 
 ### **1. etapp - 2p**
   
-5.4 Rakenduse koodirepositooriumi ülesseadmine (1p)  
-5.5 Prototüüp (1p)  
+5.4 [Rakenduse koodirepositooriumi ülesseadmine](https://github.com/MadisD/SFE) (1p)  
+5.5 [Prototüüp](https://github.com/MadisD/SFE/tree/master/Protot%C3%BC%C3%BCp) (1p)  
   
 ### **2. etapp (08.03) - -1p**  
   Jäi esitamata   
   
-### **3. etapp (22.03) - 6,6p**  
+### **3. etapp (22.03) - 9.4p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
 Kujundus, sisu ja loogika eraldatud (1p)  
   
+5.6 Projektiplaan (-0,8p)
+5.3 Rakenduse ülesseadmine testkeskkonda (-0,8p)
+1.1 Andmete salvestamine andmebaasi (1,2p)
 1.2 Andmebaasi andmete esitamine, JOIN lause (1,2p)  
 1.3 Agregeeritud andmete esitamine (1,2p)  
 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,2p)  
