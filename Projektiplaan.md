@@ -20,7 +20,7 @@ Kokku saame vaid vajadusel. Suhtluseks kasutame facebooki.
 ### **2. etapp (08.03) - -1p**  
   Jäi esitamata   
   
-### **3. etapp (22.03) - 9.4p**  
+### **3. etapp (22.03) - 9.2p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
@@ -31,15 +31,15 @@ Kujundus, sisu ja loogika eraldatud (1p)
 1.1 Andmete salvestamine andmebaasi (1,2p)  
 1.2 Andmebaasi andmete esitamine, JOIN lause (1,2p)  
 1.3 Agregeeritud andmete esitamine (1,2p)  
-1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1,2p)  
   
-### **4. etapp (05.04) - 8p**  
+### **4. etapp (05.04) - 7,8p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
 Kujundus, sisu ja loogika eraldatud (1p)  
   
 1.5 Andmete surumine (1p)  
+1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)  
 2.1 Autentimine (1p)  
 4.1 Autoriseerimine, st. ainult meldinutele kättesaadav funktsionaalsus ja sisu (1p)  
 2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (1p)  
