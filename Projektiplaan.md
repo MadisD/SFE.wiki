@@ -4,7 +4,7 @@ Python, HTML, CSS, Javascript, SQL
   
 ## Meeskonna ja rolli kirjeldus:   
 
-Projektijuht on [?]() .
+Projektijuht on Madis Dreifeld.
 Meie jaotus on üldiselt selline, et jagame iga etapi jaoks ülesanded laiali ning kõik aitavad kui kuskil tekib mingeid raskusi.
 Üldiselt tegeleb Oliver-Matis Lill serveripoolsete lahendustega ja Madis Dreifeld ning Art Reins tegelevad kujunduse ja Javascriptiga.
 Kokku saame vaid vajadusel. Suhtluseks kasutame facebooki.
