@@ -1,12 +1,12 @@
 
 ## Tehnoloogiad ja kodeerimiskeeled  
-Python, HTML, CSS, Javascript, SQL  
+PHP (Slim Framework), HTML, CSS, AngularJs, MySQL 
   
 ## Meeskonna ja rolli kirjeldus:   
 
 Projektijuht on Madis Dreifeld.
 Meie jaotus on üldiselt selline, et jagame iga etapi jaoks ülesanded laiali ning kõik aitavad kui kuskil tekib mingeid raskusi.
-Üldiselt tegeleb Oliver-Matis Lill serveripoolsete lahendustega ja Madis Dreifeld ning Art Reins tegelevad kujunduse ja Javascriptiga.
+Üldiselt tegeleb Madis Dreifeld backendiga ning Art Reins tegeleb kujunduse ja Javascriptiga.
 Kokku saame vaid vajadusel. Suhtluseks kasutame facebooki.
 
 
