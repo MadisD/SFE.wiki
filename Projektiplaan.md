@@ -29,7 +29,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 5.6 [Projektiplaan](https://github.com/MadisD/SFE/wiki/Projektiplaan) (0,8p)  
 5.3 Rakenduse ülesseadmine testkeskkonda (0,8p)    
   
-### **4. etapp (05.04) - **  
+### 4. etapp (05.04) -   
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
@@ -42,7 +42,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)  
 2.1 Autentimine (1p)   
   
-### **5. etapp (26.04) - **  
+### 5. etapp (26.04) -    
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)   
