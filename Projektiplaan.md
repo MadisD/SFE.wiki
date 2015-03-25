@@ -20,7 +20,7 @@ Kokku saame vaid vajadusel. Suhtluseks kasutame facebooki.
 ### **2. etapp (08.03) - -1p**  
   Jäi esitamata   
   
-### **3. etapp (22.03) - 9.2p**  
+### **3. etapp (22.03) - 4,6p**  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
