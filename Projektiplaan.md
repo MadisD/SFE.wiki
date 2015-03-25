@@ -29,7 +29,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 5.6 [Projektiplaan](https://github.com/MadisD/SFE/wiki/Projektiplaan) (0,8p)  
 5.3 Rakenduse ülesseadmine testkeskkonda (0,8p)    
   
-### **4. etapp (05.04) - 7,8p**  
+### **4. etapp (05.04) - **  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
@@ -40,17 +40,17 @@ Kujundus, sisu ja loogika eraldatud (1p)
 1.3 Agregeeritud andmete esitamine (1p)  
 1.5 Andmete surumine (1p)  
 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)  
-2.1 Autentimine (1p)  
-4.1 Autoriseerimine, st. ainult meldinutele kättesaadav funktsionaalsus ja sisu (1p)  
-2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (1p)  
-2.4 Päringute arvu ja mahu piiramine (1p)  
+2.1 Autentimine (1p)   
   
-### **5. etapp (26.04) - 5,4p**  
+### **5. etapp (26.04) - **  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)   
 Kujundus, sisu ja loogika eraldatud (1p)  
   
+4.1 Autoriseerimine, st. ainult meldinutele kättesaadav funktsionaalsus ja sisu (1p)  
+2.3 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (1p)  
+2.4 Päringute arvu ja mahu piiramine (1p)  
 2.2 AJAX kasutamine (0,8p)  
 3.1 AJAX viited (0,8p)  
 3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna, st. millele viidati (0,8p)  
