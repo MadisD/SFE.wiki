@@ -1,4 +1,4 @@
-### **3. etapp (22.03)  
+### 3. etapp (22.03)  
   
 HTML kehtivus (1p)  
 CSS kehtivus (1p)  
