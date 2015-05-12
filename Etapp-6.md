@@ -11,4 +11,4 @@ Testisime:
 [Jõudlustest](https://github.com/MadisD/SFE/blob/master/WebProject/j%C3%B5udlustestid/OMA.jmx)
 [Tulemused](https://github.com/MadisD/SFE/blob/master/WebProject/j%C3%B5udlustestid/omaTest.PNG)
 
-Jõudlustestid sai tehtud nii, et peale lehel ringi liikumise prooviksid nad ka olemasoleva küsitluse täitmist. 
+Jõudlustestid sai tehtud nii, et peale lehel ringi liikumise prooviksid nad ka olemasoleva küsitluse täitmist. Testid asuvad kaustas jõudlustestid.
