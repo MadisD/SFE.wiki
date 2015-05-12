@@ -1,6 +1,6 @@
 
 ## Tehnoloogiad ja kodeerimiskeeled  
-PHP (Slim Framework), HTML, CSS, AngularJs, MySQL 
+PHP (CodeIgniter), HTML, CSS, JavaScript, MySQL 
   
 ## Meeskonna ja rolli kirjeldus:   
 
