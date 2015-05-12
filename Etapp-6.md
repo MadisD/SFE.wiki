@@ -22,8 +22,8 @@ Kujundus, sisu ja loogika eraldatud (1p)
   
 1.2 Andmebaasi andmete esitamine, JOIN lause  
 1.3 Agregeeritud andmete esitamine  
-1.5 Andmete surumine 
-3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna, st. millele viidati 
+1.5 Andmete surumine  
+3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna, st. millele viidati  
 4.1 Autoriseerimine, st. ainult meldinutele kättesaadav funktsionaalsus ja sisu  
 5.1 Automaattestid (1p)  
 5.2 Jõudlustestid (1p)  
