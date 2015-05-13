@@ -25,6 +25,8 @@ Testisime:
 ##Jõudlustestid  
 [Jõudlustest](https://github.com/MadisD/SFE/blob/master/WebProject/j%C3%B5udlustestid/OMA.jmx)  
 [Tulemused](https://github.com/MadisD/SFE/blob/master/WebProject/j%C3%B5udlustestid/omaTest.PNG)  
+[Tulemuste graaf](http://www.upload.ee/image/4721292/graph.PNG)  
+Sinine joon näitab aktiivsete kasutajate arvu ning roheline joon aega, kaua lehe laadimisega läks.
 
 Jõudlustestid sai tehtud nii, et peale lehel ringi liikumise prooviksid nad ka olemasoleva küsitluse täitmist. Testid asuvad kaustas jõudlustestid.
 
