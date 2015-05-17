@@ -7,6 +7,7 @@ Kujundus, sisu ja loogika eraldatud (1p)
 1.2 [Andmebaasi andmete esitamine, JOIN lause](https://github.com/MadisD/SFE/blob/master/WebProject/application/models/Form_read_model.php#L43)  
 1.3 [Agregeeritud andmete esitamine](https://github.com/MadisD/SFE/blob/master/WebProject/application/models/Form_statistic_model.php#L20)  
 1.5 Andmete surumine  
+    Töötab uue kasutaja lisamisel. Näitab kasutajate lehel uut kasutajat.
 3.2 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna, st. millele viidati  
 4.1 Autoriseerimine, st. ainult meldinutele kättesaadav funktsionaalsus ja sisu  
 5.1 Automaattestid (1p)  
