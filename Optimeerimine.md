@@ -1,4 +1,3 @@
-## Optimiseerimine    
 Esmalt minimiseerisime CSS failid. 
  
 ### Enne:  
