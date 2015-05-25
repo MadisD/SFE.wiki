@@ -27,7 +27,8 @@ Edasi kasutasime GZIP-i, et pakkida css- ja html failid väiksemaks. Koos selleg
   
 ![](http://www.upload.ee/image/4743324/minifyhtmlpass.PNG)  
 -------------------------------------------------------  
-  CSS laadimise optimiseerimist me ei teinud, kuna siis ei oleks css kujundus enam sisust eraldatud  
+##  
+CSS laadimise optimiseerimist me ei teinud, kuna siis ei oleks css kujundus enam sisust eraldatud  
 -------------------------------------------------------  
 ### Lõpptulemus:  
 ![](http://www.upload.ee/image/4743335/mobile.PNG)  
