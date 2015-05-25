@@ -15,4 +15,15 @@ Seejärel lisasime css failidele kehtivusaja, et nad salvestataks vahemällu. Se
 ### Pärast:
 ------------------------------------------------------- 
 ![](http://www.upload.ee/image/4721397/cachingpass.PNG)
--------------------------------------------------------
+-------------------------------------------------------  
+Edasi kasutasime GZIP-i, et pakkida css- ja html failid väiksemaks. Koos sellega sai ka html failide minimiseerimise nõue täidetud.  
+### Enne:  
+-------------------------------------------------------  
+![](http://www.upload.ee/image/4743321/compression.PNG)  
+  
+![](http://www.upload.ee/image/4743322/minifyhtml.PNG)  
+### Pärast:  
+-------------------------------------------------------  
+![](http://www.upload.ee/image/4743323/compressionpass.PNG)  
+  
+![](http://www.upload.ee/image/4743324/minifyhtmlpass.PNG)
