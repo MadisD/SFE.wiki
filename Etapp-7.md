@@ -1,18 +1,16 @@
-## Optimiseerimine    
-Esmalt minimiseerisime CSS failid. 
- 
-### Enne:  
--------------------------------------------------------  
-![](http://www.upload.ee/image/4721360/minifycss.PNG)  
-### Pärast:  
--------------------------------------------------------
-![](http://www.upload.ee/image/4721363/csspass.PNG)  
--------------------------------------------------------
-Seejärel lisasime css failidele kehtivusaja, et nad salvestataks vahemällu. See tagab selle, et neid ei laeta koguaeg uuesti.  
-### Enne:
-------------------------------------------------------- 
-![](http://www.upload.ee/image/4721394/browsercaching.PNG)
-### Pärast:
-------------------------------------------------------- 
-![](http://www.upload.ee/image/4721397/cachingpass.PNG)
--------------------------------------------------------
+##Lahendusvõtted  
+HTML kehtivus (1p)  
+CSS kehtivus (1p)   
+Kujundus, sisu ja loogika eraldatud (1p)  
+  
+[Optimeerimine](https://github.com/MadisD/SFE/wiki/Optimeerimine)
+
+
+
+
+Veebilehitsejate tugi (2p)  
+Aknasuuruste tugi (2p)  
+Edasi-tagasi nuppude tugi (2p)  
+POST, GET, PUT, HEAD jt. käskude korrektne kasutamine (1p)  
+URI-de korrektne kasutamine (1p)  
+Põhifunktsionaalsuse töötamine ilma Javascriptita (1p)  
