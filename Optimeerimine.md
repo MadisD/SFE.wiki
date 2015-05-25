@@ -7,7 +7,7 @@ Esmalt minimiseerisime CSS failid.
 -------------------------------------------------------
 ![](http://www.upload.ee/image/4721363/csspass.PNG)  
 -------------------------------------------------------
-Seejärel lisasime css failidele kehtivusaja, et nad salvestataks vahemällu. See tagab selle, et neid ei laeta koguaeg uuesti.  
+Seejärel lisasime css failidele kehtivusaja, et nad salvestataks vahemällu. See tagab selle, et neid ei laeta koguaeg uuesti. Selleks lisasime vastava mooduli [htaccess faili](https://github.com/MadisD/SFE/blob/master/WebProject/.htaccess#L1).    
 ### Enne:  
 ------------------------------------------------------- 
 ![](http://www.upload.ee/image/4721394/browsercaching.PNG)
@@ -15,7 +15,7 @@ Seejärel lisasime css failidele kehtivusaja, et nad salvestataks vahemällu. Se
 ------------------------------------------------------- 
 ![](http://www.upload.ee/image/4721397/cachingpass.PNG)
 -------------------------------------------------------  
-Edasi kasutasime GZIP-i, et pakkida css- ja html failid väiksemaks. Koos sellega sai ka html failide minimiseerimise nõue täidetud.  
+Edasi kasutasime htaccessis [deflate moodulit](https://github.com/MadisD/SFE/blob/master/WebProject/.htaccess#L27), et pakkida css- ja html failid väiksemaks. Koos sellega sai ka html failide minimiseerimise nõue täidetud.  
 ### Enne:  
 -------------------------------------------------------  
 ![](http://www.upload.ee/image/4743321/compression.PNG)  
