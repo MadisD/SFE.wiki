@@ -3,8 +3,8 @@ HTML kehtivus (1p)
 CSS kehtivus (1p)   
 Kujundus, sisu ja loogika eraldatud (1p)  
   
-[Optimeerimine](https://github.com/MadisD/SFE/wiki/Optimeerimine)  
-[Realiseeritud Funktsionaalsused](https://github.com/MadisD/SFE/wiki/Realiseeritud-Funktsionaalsused)
+2.4 [Optimeerimine](https://github.com/MadisD/SFE/wiki/Optimeerimine)  
+5.7 [Realiseeritud Funktsionaalsused](https://github.com/MadisD/SFE/wiki/Realiseeritud-Funktsionaalsused)
 
 
 Veebilehitsejate tugi (2p)  
