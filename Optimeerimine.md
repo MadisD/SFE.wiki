@@ -30,7 +30,6 @@ Edasi kasutasime GZIP-i, et pakkida css- ja html failid väiksemaks. Koos selleg
   CSS laadimise optimiseerimist me ei teinud, kuna siis ei oleks css kujundus enam sisust eraldatud  
 -------------------------------------------------------  
 ### Lõpptulemus:  
-![](http://www.upload.ee/image/4743335/mobile.PNG)  
-![](http://www.upload.ee/image/4743336/desktop.PNG)  
+![](http://www.upload.ee/image/4743335/mobile.PNG)![](http://www.upload.ee/image/4743336/desktop.PNG)  
   
 ![](http://www.upload.ee/image/4743337/userexp.PNG)
